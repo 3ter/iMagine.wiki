@@ -13,7 +13,8 @@ To prevent the necessity of having to type everything into the same map, instead
 
 Here is some pseudocode for what a written map could look like. (This section can be changed as soon as the actual code is figured out.)
 
-`StartMap
+```
+StartMap
 #north ForestMap
 #east MountainMap
 #south SeaMap
@@ -22,20 +23,21 @@ Here is some pseudocode for what a written map could look like. (This section ca
 #look "This is where you came from."
 
 #content "You are on the starting map. What do you want to do?"
-`
+```
 
-`ForestMap
+```
+ForestMap
 
 #south StartMap
 
 #look "You see a dark forest which lures you in."
 
 #content "You are surrounded by trees."
-`
+```
 
-The two map examples would create a gameplay similar to this (user inputs are indicated by a preceding ":"
+The two map examples would create a gameplay similar to this (user inputs are indicated by a preceding `:`
 
-`
+```
 START GAME
 
 You are on the starting map. What do you want to do?
@@ -51,7 +53,7 @@ You are surrounded by trees.
 :look south
 
 This is where you came from.
-`
+```
 
 For interior settings, it's even possible to extend this system with #up and #down descriptors to give the possibility of stairways or other height relevant movement options.
 
@@ -76,19 +78,19 @@ Furthermore, such a system would allow for potential "lost woods" scanarios wher
 
 Some maps can have lock conditions before they can be entered. These conditions can obviously be having a key or having solved a puzzle somewhere. These can be set in the map's preamble as well.
 
-`TestMap
-
+```
+TestMap
 #condition Inventory.Key1
-`
+```
 
 Would mean, Key1 needs to be in the players inventory in order to access the map. Some maps however can be hardlocked, such as being at the edge of the map but letting the player look beyond it.
 
-`SeaEdgeWest
-
+```
+SeaEdgeWest
 #condition Locked
 
 #look "You see nothing but water everywhere. In the faraway distance, the last rays of sunbeam are visible."
-`
+```
 
 ## Further Thoughts
 
