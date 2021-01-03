@@ -61,7 +61,7 @@ For interior settings, it's even possible to extend this system with #up and #do
 
 Having maps in separate files makes it easier to create a basic map layout. It also delivers a considerable advantage over a purely grid based map system, such as this:
 
-![Grid](https://user-images.githubusercontent.com/4452303/103487164-a4b31400-4e03-11eb-8dc5-2bd4d90ec971.png)
+![Grid](https://user-images.githubusercontent.com/4452303/103487430-b3022f80-4e05-11eb-932f-78d61651bdce.png)
 
 Here, there is no possibility for "complex" map structures, such as here:
 
