@@ -1,1 +1,95 @@
-Test
+# iMagine Map Editor Guideline
+
+## Summary
+
+Each map is its own file containing all the required info, such as
+* Text content
+* Interaction content
+* Location of other maps
+
+## Map System
+
+To prevent the necessity of having to type everything into the same map, instead each map includes data relevant to itself as well as where it leads. This makes it easier to rearrange maps at a later stage.
+
+Here is some pseudocode for what a written map could look like. (This section can be changed as soon as the actual code is figured out.)
+
+`StartMap
+#north ForestMap
+#east MountainMap
+#south SeaMap
+#west DesertMap
+
+#look "This is where you came from."
+
+#content "You are on the starting map. What do you want to do?"
+`
+
+`ForestMap
+
+#south StartMap
+
+#look "You see a dark forest which lures you in."
+
+#content "You are surrounded by trees."
+`
+
+The two map examples would create a gameplay similar to this (user inputs are indicated by a preceding ":"
+
+`
+START GAME
+
+You are on the starting map. What do you want to do?
+
+:look north
+
+You see a dark forest which lures you in.
+
+:go north
+
+You are surrounded by trees.
+
+:look south
+
+This is where you came from.
+`
+
+For interior settings, it's even possible to extend this system with #up and #down descriptors to give the possibility of stairways or other height relevant movement options.
+
+## Advantages of the Map System
+
+Having maps in separate files makes it easier to create a basic map layout. It also delivers a considerable advantage over a purely grid based map system, such as this:
+
+![Grid](https://user-images.githubusercontent.com/4452303/103487164-a4b31400-4e03-11eb-8dc5-2bd4d90ec971.png)
+
+Here, there is no possibility for "complex" map structures, such as here:
+
+![Advanced System](https://user-images.githubusercontent.com/4452303/103487174-c0b6b580-4e03-11eb-8626-eb6dd8e4e9f8.png)
+
+In a purely grid based system, maps B and G would necessarily be connected with each other and splitting paths such as at C and I would be impossible.
+
+Furthermore, such a system would allow for potential "lost woods" scanarios where it's easy to set the player returning to the start at a wrong turn.
+
+![Don't do a wrong turn!](https://user-images.githubusercontent.com/4452303/103487179-c6ac9680-4e03-11eb-9ded-f6e97cb158f4.png)
+
+
+## Conditions
+
+Some maps can have lock conditions before they can be entered. These conditions can obviously be having a key or having solved a puzzle somewhere. These can be set in the map's preamble as well.
+
+`TestMap
+
+#condition Inventory.Key1
+`
+
+Would mean, Key1 needs to be in the players inventory in order to access the map. Some maps however can be hardlocked, such as being at the edge of the map but letting the player look beyond it.
+
+`SeaEdgeWest
+
+#condition Locked
+
+#look "You see nothing but water everywhere. In the faraway distance, the last rays of sunbeam are visible."
+`
+
+## Further Thoughts
+
+Of course, al lot more can be constructed with such a modular approach. such as sound effects playing at times or music changing. For example, in the lost woods map, the music could slightly change when you look in a certain direction to lead you the correct path, very much like the Lost Woods in Ocarina of Time.
