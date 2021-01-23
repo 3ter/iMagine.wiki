@@ -92,6 +92,42 @@ SeaEdgeWest
 #look "You see nothing but water everywhere. In the faraway distance, the last rays of sunbeam are visible."
 ```
 
+## Adaptive Text
+
+Apart from maps being locked behind conditions, certain text elements can also work adaptively to sew more variety through the experience and make the text less monotone. There are different kind of switches that can trigger different texts.
+
+### Pass through the map
+
+```
+#conntent.1 You enter a room with an ancient armchair. There's a sunray shining into the room almost directly illuminating the armchair.
+
+#content.2 You're back in the room with the armchair. Dust particles almost glitter in the sunbeam.
+
+#content.3 You're in the room with the armchair again. You begin to wonder how long it has been since the last time somebody sat on it...
+```
+
+Some of the text blocks can cycle between each other after a certain point. Not sure how to properly set this up easily. Maybe with a "goto" or something after a text?
+
+### After certain action had been done
+
+After certain actionv have been done in the game the text can change accordingly. Of course these actions can always simply trigger certain switches which are bound to these actions.
+
+```
+#content There is little of relevance in this room, except a wooden door on the other side.
+
+#content.triedDoor There is little of relevance in this room, except a wooden door on the other side. You have already tried opening it but it wouldn't budge.
+```
+
+### Items in inventory
+
+Owning certain items can change the text which is displayed in a room.
+
+```
+#content On the other side of the room is a green lock. It has a triangle shaped keyhole.
+
+#content.inventory.keyGreen On the other side of the room is a green lock. You wonder if the green triangle shaped key fits well into this keyhole.
+```
+
 ## Further Thoughts
 
 Of course, al lot more can be constructed with such a modular approach. such as sound effects playing at times or music changing. For example, in the lost woods map, the music could slightly change when you look in a certain direction to lead you the correct path, very much like the Lost Woods in Ocarina of Time.
