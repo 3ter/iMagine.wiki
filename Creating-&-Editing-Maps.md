@@ -99,7 +99,7 @@ Apart from maps being locked behind conditions, certain text elements can also w
 ### Pass through the map
 
 ```
-#conntent.1 You enter a room with an ancient armchair. There's a sunray shining into the room almost directly illuminating the armchair.
+#content.1 You enter a room with an ancient armchair. There's a sunray shining into the room almost directly illuminating the armchair.
 
 #content.2 You're back in the room with the armchair. Dust particles almost glitter in the sunbeam.
 
