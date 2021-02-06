@@ -39,7 +39,7 @@ This is done using the redirection operator `>` followed by the section keyword 
 ## HTML-like inline formatting
 
 Within the text you can add HTML-like text with CSS-like key-value syntax to mark-up the text. e.g.
-```
+```html
 You find yourself at a beach. <span style="text-speed:2000">You hear the waves come and go</span>, the <span style="color:red">red</span> sunset reflects on the <span style="color:blue">water’s</span> surface.
 ```
 The currently supported keys can be looked up in the function `applyMarkdownCommand` in the file `narrator.go` (as it belongs to the narrator text, the player text is currently not marked-up).
