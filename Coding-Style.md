@@ -10,3 +10,14 @@ var globalMenuItems = []*mainMenuItem{
 	{"Quit", "Quit", "unselected"},
 }
 ```
+
+# Surround map keys with backticks
+
+To have the editor highlight keys in map accesses surround them with backticks
+```go
+GlobalScenes[`sceneName`].mapConfig.Look
+```
+is better readable than
+```go
+GlobalScenes[sceneName].mapConfig.Look
+```
