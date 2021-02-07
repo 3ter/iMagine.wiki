@@ -18,8 +18,8 @@ On the other side they also are expected to be the save system. In these files w
 }
 ```
 
-## directions
+## `directions`
 Directions are a map from a direction to a scene name.
 
-## look
+## `look`
 Look provides the information that is provided when someone looks at this scene (only possible from an adjacent map tile).
