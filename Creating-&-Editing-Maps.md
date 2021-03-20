@@ -5,6 +5,7 @@
 Each map is its own file containing all the required info, such as
 * Text content
 * Interaction content
+* Map exits
 * Location of other maps
 
 ## Map System
@@ -73,6 +74,21 @@ Furthermore, such a system would allow for potential "lost woods" scanarios wher
 
 ![Don't do a wrong turn!](https://user-images.githubusercontent.com/4452303/103487179-c6ac9680-4e03-11eb-9ded-f6e97cb158f4.png)
 
+## Map Exits
+
+Maps can be left on certain points. These can either be cardinal points or other directions on where to go, such as a door or a cave.
+They are defined by their description ("east", "door", "stairs") and the map which that points to. The syntax for these should work universally so that "go down stairs" has the same effect as "go north". (What about staircases you can go both up and down?? What about stairs you can only go down on one map and the player types "go up stairs", would that still work? Should defined exit points have the option for a modifier which specifies the "go" command to tell it, it only works in this combination?)
+
+
+```
+Mountain
+#east ForestMap
+#south SeaMap
+#west DesertMap
+#cave CaveMap
+```
+
+If the player wants to go somewhere which doesn't exist the game should simply respond by saying it can't go there.
 
 ## Conditions
 
